@@ -1,1 +1,90 @@
 # WaterMSXHub
+
+A collection of EPANET-MSX models for water quality in water distribution networks. Each model has its
+`.msx` file, the `.inp` file of its network if one is available, the source and license of every file, and the
+result of a test run. A test run shows that the files work together. It does not validate the chemistry.
+
+WaterMSXHub follows the idea and the layout of the
+[WaterBenchmarkHub](https://github.com/WaterFutures/WaterBenchmarkHub), a platform for benchmarks and data sets
+of water distribution networks. Use the WaterBenchmarkHub for networks and benchmarks, and WaterMSXHub for
+multi-species water quality models.
+
+The models are also available as the Python package *water-msx-hub*. The website is in
+[docs/](https://github.com/KIOS-Research/WaterMSXHub/tree/main/docs): open `docs/index.html` in a browser.
+
+## Installation
+
+The package needs Python 3.11 or newer, and no other packages. It contains the model files.
+
+### PyPI
+
+```
+pip install water-msx-hub
+```
+
+### Git
+
+```
+git clone https://github.com/KIOS-Research/WaterMSXHub.git
+cd WaterMSXHub
+pip install .
+```
+
+## Quick example
+
+```python
+from water_msx_hub import list_models, load
+
+print(list_models())
+
+model = load("arsenic-net3")
+print(model.info["species"])
+print(model.msx, model.inp)
+```
+
+To run a model with [EPyT](https://github.com/OpenWaterAnalytics/EPyT) (`pip install "epyt>=2.3.5.5"`), work on a copy of
+its files, because EPyT writes temporary files next to them:
+
+```python
+from epyt import epanet
+from water_msx_hub import load
+
+msx, *variants, inp = load("arsenic-net3").copy("my_folder")
+d = epanet(str(inp))
+d.loadMSXFile(str(msx))
+result = d.getMSXComputedQualityNode()
+print(d.getMSXSpeciesNameID())
+print(result.Time, result.Quality)
+d.unloadMSX()
+d.unload()
+```
+
+## How to contribute
+
+Open an issue to suggest a model or report a problem. Run the tests with `python -m unittest discover tests`.
+
+## License
+
+MIT license, see [LICENSE](https://github.com/KIOS-Research/WaterMSXHub/blob/main/LICENSE). It covers the code and
+the website of the hub. The model files keep the licenses of their sources (MIT, BSD-3-Clause or EUPL-1.2), which
+are named in the `model.toml` of each model.
+
+The layout of the website is based on the WaterBenchmarkHub (MIT). The website also uses Bootstrap (MIT) and
+Bootstrap Icons (MIT). All license texts are in
+[docs/static/licenses/](https://github.com/KIOS-Research/WaterMSXHub/tree/main/docs/static/licenses).
+
+This project is not affiliated with or endorsed by the EPA or the authors of the models.
+
+## References
+
+- WaterBenchmarkHub: Artelt, A., Giese, K., Vrachimis, S. G., Eliades, D. G., Polycarpou, M. M., and Hammer, B.
+  (2025). The WaterBenchmarkHub: A Platform for Benchmarks in Water Distribution Networks. The University of
+  Sheffield. https://doi.org/10.15131/SHEF.DATA.29921051.V1
+- EPANET-MSX: Shang, F., Rossman, L. A., and Uber, J. G. (2023).
+  [EPANET-MSX 2.0 User Manual](https://github.com/USEPA/EPANETMSX/blob/master/Doc/EPANETMSX.pdf).
+  EPA/600/R-22/199. U.S. Environmental Protection Agency, Cincinnati, OH.
+- EPANET-MSX: Shang, F., Uber, J. G., and Rossman, L. A. (2008). Modeling Reaction and Transport of Multiple
+  Species in Water Distribution Systems. Environmental Science & Technology, 42(3), 808-814.
+  https://doi.org/10.1021/es072011z
+
+The references of each model are on its page.

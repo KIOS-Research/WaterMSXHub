@@ -1,0 +1,58 @@
+title = "Chloramine Decay in Net3"
+summary = "Monochloramine decomposition in Net3, including reactions with organic carbon."
+description = "Monochloramine decomposition in EPANET example network Net3. It extends the batch decay model with the reactions of organic carbon with monochloramine and hypochlorous acid."
+chemistry = ["Chloramines", "Organic carbon"]
+network = "Net3"
+pairing = "Distributed together, and described as one example in the upstream readme."
+
+[[files]]
+name = "Net3-NH2CL.msx"
+role = "msx"
+note = "Main file"
+repository = "OpenWaterAnalytics/epanet-msx"
+path = "example-api/legacy-examples/Net3-NH2Cl/Net3-NH2CL.msx"
+url = "https://github.com/OpenWaterAnalytics/epanet-msx/blob/HEAD/example-api/legacy-examples/Net3-NH2Cl/Net3-NH2CL.msx"
+license = "MIT"
+sha256 = "3e43bd2aa2087f366bd53bdd9975eeba1fbf65a0293c994059647f427cc73635"
+
+[[files]]
+name = "Net3-NH2CL-gc.msx"
+role = "msx"
+note = "Same model with COMPILER GC"
+repository = "OpenWaterAnalytics/epanet-msx"
+path = "example-api/legacy-examples/Net3-NH2Cl/Net3-NH2CL-gc.msx"
+url = "https://github.com/OpenWaterAnalytics/epanet-msx/blob/HEAD/example-api/legacy-examples/Net3-NH2Cl/Net3-NH2CL-gc.msx"
+license = "MIT"
+sha256 = "3156401aca423ad5f36fc6c77e411a031930c7cf7f5eec825450ebcd1b5f7041"
+
+[[files]]
+name = "Net3-NH2CL-vc.msx"
+role = "msx"
+note = "Same model with COMPILER VC"
+repository = "OpenWaterAnalytics/epanet-msx"
+path = "example-api/legacy-examples/Net3-NH2Cl/Net3-NH2CL-vc.msx"
+url = "https://github.com/OpenWaterAnalytics/epanet-msx/blob/HEAD/example-api/legacy-examples/Net3-NH2Cl/Net3-NH2CL-vc.msx"
+license = "MIT"
+sha256 = "742f61b635a983f97583b858674e05d326ed5316b02d16b1ea80bd5d63e9eb4b"
+
+[[files]]
+name = "Net3-NH2CL.inp"
+role = "inp"
+note = "Network"
+repository = "OpenWaterAnalytics/epanet-msx"
+path = "example-api/legacy-examples/Net3-NH2Cl/Net3-NH2CL.inp"
+url = "https://github.com/OpenWaterAnalytics/epanet-msx/blob/HEAD/example-api/legacy-examples/Net3-NH2Cl/Net3-NH2CL.inp"
+license = "MIT"
+sha256 = "e59b2195138a4c6f8d6b62cfc58b054d2883b3b7c1dbfb8560c92bb14949a2b0"
+
+[[references]]
+text = "Vikesland, P. J., Ozekin, K., and Valentine, R. L. (2001). Monochloramine Decay in Model and Distribution System Waters. Water Research, 35(7), 1766-1776."
+doi = "10.1016/S0043-1354(00)00406-1"
+
+[[references]]
+text = "Duirk, S. E., Gombert, B., Croué, J.-P., and Valentine, R. L. (2005). Modeling Monochloramine Loss in the Presence of Natural Organic Matter. Water Research, 39(14), 3418-3431."
+doi = "10.1016/j.watres.2005.06.003"
+
+[[references]]
+text = "Shang, F., Rossman, L. A., and Uber, J. G. (2023). EPANET-MSX 2.0 User Manual, Section 5.5. EPA/600/R-22/199. U.S. Environmental Protection Agency, Cincinnati, OH."
+url = "https://cfpub.epa.gov/si/si_public_file_download.cfm?p_download_id=547058&Lab=CESER"

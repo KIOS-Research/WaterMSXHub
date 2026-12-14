@@ -1,0 +1,38 @@
+title = "Chloramine Decay with Organic Carbon in Net1"
+summary = "The chloramine and organic carbon model applied to Net1, with a tracer of tank water."
+description = "The beaker chloramine model applied to EPANET example network Net1. It adds a tracer that shows the share of water coming from the tank. The references cover the monochloramine and organic carbon reactions. The file gives no reference for its trichloramine reactions."
+chemistry = ["Chloramines", "Organic carbon"]
+network = "Net1"
+pairing = "Distributed in the same folder, and the file is named after Net1."
+
+[[files]]
+name = "Net1-NH2CL_JV_TOC.msx"
+role = "msx"
+note = "Main file"
+repository = "mfrankel923/MSXPY"
+path = "INP_and_MSX_Files/Net1-NH2CL_JV_TOC.msx"
+url = "https://github.com/mfrankel923/MSXPY/blob/HEAD/INP_and_MSX_Files/Net1-NH2CL_JV_TOC.msx"
+license = "MIT"
+sha256 = "e243552ca61434a5766956eb9513dc9a6ecc949fa705c422c559aaea9abc6021"
+
+[[files]]
+name = "Net1.inp"
+role = "inp"
+note = "Network"
+repository = "mfrankel923/MSXPY"
+path = "INP_and_MSX_Files/Net1.inp"
+url = "https://github.com/mfrankel923/MSXPY/blob/HEAD/INP_and_MSX_Files/Net1.inp"
+license = "MIT"
+sha256 = "21ad90b165fa4d39043567b86dd786f75bfe8cf25ea002d6852ea67afeb42679"
+
+[[references]]
+text = "Vikesland, P. J., Ozekin, K., and Valentine, R. L. (2001). Monochloramine Decay in Model and Distribution System Waters. Water Research, 35(7), 1766-1776."
+doi = "10.1016/S0043-1354(00)00406-1"
+
+[[references]]
+text = "Duirk, S. E., Gombert, B., Croué, J.-P., and Valentine, R. L. (2005). Modeling Monochloramine Loss in the Presence of Natural Organic Matter. Water Research, 39(14), 3418-3431."
+doi = "10.1016/j.watres.2005.06.003"
+
+[[references]]
+text = "Shang, F., Rossman, L. A., and Uber, J. G. (2023). EPANET-MSX 2.0 User Manual, Section 5.5. EPA/600/R-22/199. U.S. Environmental Protection Agency, Cincinnati, OH."
+url = "https://cfpub.epa.gov/si/si_public_file_download.cfm?p_download_id=547058&Lab=CESER"

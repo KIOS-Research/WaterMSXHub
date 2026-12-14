@@ -1,0 +1,36 @@
+title = "Arsenite Oxidation by Chlorine"
+summary = "Arsenite is oxidised to arsenate by free chlorine, which also decays in the bulk water."
+description = "Kinetic model of arsenite, arsenate and free chlorine, used by the contamination example of the EPANET-Matlab Toolkit. Chlorine is kept at 0.7 mg/L at the reservoir. The file alone has no arsenite source: the Toolkit example adds the injection from its script, so a direct run shows chlorine only."
+chemistry = ["Arsenic", "Chlorine"]
+network = "BWSN-1"
+pairing = "The upstream example script EX0_CCWI2016_contamination_simulation.m loads this network with this file."
+
+[[files]]
+name = "Arsenite.msx"
+role = "msx"
+note = "Main file"
+repository = "OpenWaterAnalytics/EPANET-Matlab-Toolkit"
+path = "examples/Arsenite.msx"
+url = "https://github.com/OpenWaterAnalytics/EPANET-Matlab-Toolkit/blob/d807195772188f1faf6400ad8837df77f4bb5101/examples/Arsenite.msx"
+license = "EUPL-1.2"
+sha256 = "ac3812579a3733d8fa97e63330312388df2ac69e1b770eedda3633355d04354f"
+
+[[files]]
+name = "Arsenite_temp.msx"
+role = "msx"
+note = "Same model with explicit options and a 3600 s time step"
+repository = "OpenWaterAnalytics/EPANET-Matlab-Toolkit"
+path = "examples/Arsenite_temp.msx"
+url = "https://github.com/OpenWaterAnalytics/EPANET-Matlab-Toolkit/blob/d807195772188f1faf6400ad8837df77f4bb5101/examples/Arsenite_temp.msx"
+license = "EUPL-1.2"
+sha256 = "5f9e4eaa79252c7fd284a3acfbedecb0cc9a4d68b8064ed6cb2b938dbfeb941a"
+
+[[files]]
+name = "BWSN_Network_1.inp"
+role = "inp"
+note = "Network"
+repository = "OpenWaterAnalytics/EPANET-Matlab-Toolkit"
+path = "networks/asce-tf-wdst/Battle of the Water Sensor Networks/BWSN_Network_1.inp"
+url = "https://github.com/OpenWaterAnalytics/EPANET-Matlab-Toolkit/blob/d807195772188f1faf6400ad8837df77f4bb5101/networks/asce-tf-wdst/Battle%20of%20the%20Water%20Sensor%20Networks/BWSN_Network_1.inp"
+license = "EUPL-1.2"
+sha256 = "510af942ec643eb87adcf26e5a7df1cc4c23eb0c1e470a8a1257ed055f1956f1"

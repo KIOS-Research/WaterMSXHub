@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "water-msx-hub"
+description = "EPANET-MSX models for water quality in water distribution networks"
+license = {text = "MIT. The model files keep the licenses of their sources: MIT, BSD-3-Clause and EUPL-1.2."}
+requires-python = ">=3.11"
+authors = [{name = "WaterMSXHub Developers"}]
+keywords = ["water", "networks", "epanet", "epanet-msx", "water quality"]
+classifiers = [
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering",
+]
+dynamic = ["version", "readme"]
+
+[project.urls]
+Repository = "https://github.com/KIOS-Research/WaterMSXHub"
+Issues = "https://github.com/KIOS-Research/WaterMSXHub/issues"
+
+[tool.setuptools]
+packages = ["water_msx_hub", "water_msx_hub.data", "water_msx_hub.licenses"]
+
+[tool.setuptools.package-dir]
+water_msx_hub = "src"
+"water_msx_hub.data" = "docs/static/models"
+"water_msx_hub.licenses" = "docs/static/licenses"
+
+[tool.setuptools.package-data]
+water_msx_hub = ["VERSION", "database.json"]
+"water_msx_hub.data" = ["*/*.msx", "*/*.inp", "*/model.toml"]
+"water_msx_hub.licenses" = ["*.txt"]
+
+[tool.setuptools.dynamic]
+version = {file = "src/VERSION"}
+readme = {file = "README.md", content-type = "text/markdown"}

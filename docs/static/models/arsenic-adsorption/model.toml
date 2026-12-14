@@ -1,0 +1,60 @@
+title = "Arsenic Oxidation and Adsorption"
+summary = "Arsenite is oxidised to arsenate by monochloramine, and arsenate adsorbs to the pipe wall."
+description = "Arsenite (AS3) is oxidised to arsenate (AS5) by monochloramine, which decays at the same time. Arsenate is adsorbed to the pipe wall up to a saturation limit, under the local equilibrium assumption. The network is the small example network of the EPANET-MSX user manual."
+chemistry = ["Arsenic", "Chloramines"]
+network = "Test network"
+pairing = "Distributed together, and described as one example in the upstream readme."
+
+[[files]]
+name = "example.msx"
+role = "msx"
+note = "Main file"
+repository = "OpenWaterAnalytics/epanet-msx"
+path = "example-api/legacy-examples/As5Adsorb/example.msx"
+url = "https://github.com/OpenWaterAnalytics/epanet-msx/blob/HEAD/example-api/legacy-examples/As5Adsorb/example.msx"
+license = "MIT"
+sha256 = "d3aae880845845b1a2cd62698e24769c6af10f42546ae87d8e17fc218f124adf"
+
+[[files]]
+name = "example-gc.msx"
+role = "msx"
+note = "Same model with COMPILER GC"
+repository = "OpenWaterAnalytics/epanet-msx"
+path = "example-api/legacy-examples/As5Adsorb/example-gc.msx"
+url = "https://github.com/OpenWaterAnalytics/epanet-msx/blob/HEAD/example-api/legacy-examples/As5Adsorb/example-gc.msx"
+license = "MIT"
+sha256 = "e580385fe555fdbadb48b11595da083b3a8ba31126776409fa7207413889349c"
+
+[[files]]
+name = "example-vc.msx"
+role = "msx"
+note = "Same model with COMPILER VC"
+repository = "OpenWaterAnalytics/epanet-msx"
+path = "example-api/legacy-examples/As5Adsorb/example-vc.msx"
+url = "https://github.com/OpenWaterAnalytics/epanet-msx/blob/HEAD/example-api/legacy-examples/As5Adsorb/example-vc.msx"
+license = "MIT"
+sha256 = "a963519270da0bb6ea93d6e5c7e1d1ba0ef8ebd357c9f9d9266b854d2efb75a9"
+
+[[files]]
+name = "example-usepa.msx"
+role = "msx"
+note = "USEPA copy, with the SPECIES keyword in [REPORT]"
+repository = "USEPA/EPANETMSX"
+path = "Examples/example.msx"
+url = "https://github.com/USEPA/EPANETMSX/blob/HEAD/Examples/example.msx"
+license = "MIT"
+sha256 = "ec581f2bf0841b4dbffaa38b6d249c790b589a6950b4bdba49df275e6ce86aed"
+
+[[files]]
+name = "example.inp"
+role = "inp"
+note = "Network"
+repository = "OpenWaterAnalytics/epanet-msx"
+path = "example-api/legacy-examples/As5Adsorb/example.inp"
+url = "https://github.com/OpenWaterAnalytics/epanet-msx/blob/HEAD/example-api/legacy-examples/As5Adsorb/example.inp"
+license = "MIT"
+sha256 = "a9864c9efd22929284eaf5b437c65ce3e5e791abf9194d347a07e821348e7061"
+
+[[references]]
+text = "Shang, F., Rossman, L. A., and Uber, J. G. (2023). EPANET-MSX 2.0 User Manual, Sections 2.2 and 3.1. EPA/600/R-22/199. U.S. Environmental Protection Agency, Cincinnati, OH."
+url = "https://cfpub.epa.gov/si/si_public_file_download.cfm?p_download_id=547058&Lab=CESER"

@@ -1,0 +1,30 @@
+title = "Two-Source Chlorine Decay in Net3"
+summary = "Chlorine decay with a rate that depends on the mix of two water sources."
+description = "The two sources of EPANET example network Net3 have very different chlorine decay rates. A conservative tracer gives the share of each source, and the decay coefficient of the blended water is a linear mix of the two. Check the units before use: the file applies the decay constants 1.3 and 17.7 per hour, but the EPANET-MSX manual gives the same values per day."
+chemistry = ["Chlorine"]
+network = "Net3"
+pairing = "Distributed together, with the same file name."
+
+[[files]]
+name = "Net3_trace.msx"
+role = "msx"
+note = "Main file"
+repository = "OpenWaterAnalytics/EPANET-Matlab-Toolkit"
+path = "networks/epanet-desktop/Net3/Net3_trace.msx"
+url = "https://github.com/OpenWaterAnalytics/EPANET-Matlab-Toolkit/blob/d807195772188f1faf6400ad8837df77f4bb5101/networks/epanet-desktop/Net3/Net3_trace.msx"
+license = "EUPL-1.2"
+sha256 = "0280b645c7ac82970b286afdecd3136a5d2df2d5310997cf21ed46cb2ee4660d"
+
+[[files]]
+name = "Net3_trace.inp"
+role = "inp"
+note = "Network"
+repository = "OpenWaterAnalytics/EPANET-Matlab-Toolkit"
+path = "networks/epanet-desktop/Net3/Net3_trace.inp"
+url = "https://github.com/OpenWaterAnalytics/EPANET-Matlab-Toolkit/blob/d807195772188f1faf6400ad8837df77f4bb5101/networks/epanet-desktop/Net3/Net3_trace.inp"
+license = "EUPL-1.2"
+sha256 = "894345331285ca4ce5b7770ccda21324d21a6a8616db3b8d5b1070db88a1f0e4"
+
+[[references]]
+text = "Shang, F., Rossman, L. A., and Uber, J. G. (2023). EPANET-MSX 2.0 User Manual, Section 5.1. EPA/600/R-22/199. U.S. Environmental Protection Agency, Cincinnati, OH."
+url = "https://cfpub.epa.gov/si/si_public_file_download.cfm?p_download_id=547058&Lab=CESER"

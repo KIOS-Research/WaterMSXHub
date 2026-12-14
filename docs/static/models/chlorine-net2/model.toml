@@ -1,0 +1,55 @@
+title = "Chlorine Decay in Net2"
+summary = "First-order chlorine decay in the bulk water and at the pipe wall."
+description = "Bulk and wall chlorine decay in EPANET example network Net2. The wall reaction is limited by mass transfer. The network file describes the same decay for EPANET, so the two engines can be compared. Small differences are expected, because the MSX file uses the turbulent mass transfer equation in every flow regime."
+chemistry = ["Chlorine"]
+network = "Net2"
+pairing = "Distributed together, and described as one example in the upstream readme."
+
+[[files]]
+name = "net2-cl2.msx"
+role = "msx"
+note = "Main file"
+repository = "OpenWaterAnalytics/epanet-msx"
+path = "example-api/legacy-examples/Net2-CL2/net2-cl2.msx"
+url = "https://github.com/OpenWaterAnalytics/epanet-msx/blob/HEAD/example-api/legacy-examples/Net2-CL2/net2-cl2.msx"
+license = "MIT"
+sha256 = "25d99be0dd70907dbcb497636f05a98936e086c1a742ec6dd8e269545ebe7e3c"
+
+[[files]]
+name = "net2-cl2-gc.msx"
+role = "msx"
+note = "Same model with COMPILER GC"
+repository = "OpenWaterAnalytics/epanet-msx"
+path = "example-api/legacy-examples/Net2-CL2/net2-cl2-gc.msx"
+url = "https://github.com/OpenWaterAnalytics/epanet-msx/blob/HEAD/example-api/legacy-examples/Net2-CL2/net2-cl2-gc.msx"
+license = "MIT"
+sha256 = "1d125e097c91fa757dc0357830822118310da1163275c36c12b6e451ef007ead"
+
+[[files]]
+name = "net2-cl2-vc.msx"
+role = "msx"
+note = "Same model with COMPILER VC"
+repository = "OpenWaterAnalytics/epanet-msx"
+path = "example-api/legacy-examples/Net2-CL2/net2-cl2-vc.msx"
+url = "https://github.com/OpenWaterAnalytics/epanet-msx/blob/HEAD/example-api/legacy-examples/Net2-CL2/net2-cl2-vc.msx"
+license = "MIT"
+sha256 = "f21e2a3280c5692e4472a469dbfdfb62bc803502ec17b441f8ff696131d0193d"
+
+[[files]]
+name = "net2-cl2.inp"
+role = "inp"
+note = "Network"
+repository = "OpenWaterAnalytics/epanet-msx"
+path = "example-api/legacy-examples/Net2-CL2/net2-cl2.inp"
+url = "https://github.com/OpenWaterAnalytics/epanet-msx/blob/HEAD/example-api/legacy-examples/Net2-CL2/net2-cl2.inp"
+license = "MIT"
+sha256 = "219ee99f4becf60f8c45ba61abe979476556a65efd9885826af84a96418a597d"
+
+[[links]]
+name = "net2-cl2.msx (3600 s time step)"
+url = "https://github.com/OpenWaterAnalytics/epanet-matlab/blob/HEAD/Test/net2-cl2.msx"
+note = "No licence found upstream, so the file is linked and not copied."
+
+[[references]]
+text = "Shang, F., Rossman, L. A., and Uber, J. G. (2023). EPANET-MSX 2.0 User Manual, Section 5.2. EPA/600/R-22/199. U.S. Environmental Protection Agency, Cincinnati, OH."
+url = "https://cfpub.epa.gov/si/si_public_file_download.cfm?p_download_id=547058&Lab=CESER"

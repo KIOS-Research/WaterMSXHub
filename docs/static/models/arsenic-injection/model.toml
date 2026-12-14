@@ -1,0 +1,26 @@
+title = "Arsenic Injection with Wall Adsorption"
+summary = "A short arsenic injection with first-order adsorption to, and desorption from, the pipe wall."
+description = "Arsenic is injected at node 105 for one pattern step and is then exchanged between the bulk water and the pipe wall with first-order adsorption and desorption rates. The wall quantity is declared upstream as a BULK species."
+chemistry = ["Arsenic"]
+network = "Net3"
+pairing = "Distributed in the same folder, and the injection node 105 exists in this network."
+
+[[files]]
+name = "Arsenic_Reaction.msx"
+role = "msx"
+note = "Main file"
+repository = "USEPA/msx_tools"
+path = "input_files/Arsenic_Reaction.msx"
+url = "https://github.com/USEPA/msx_tools/blob/HEAD/input_files/Arsenic_Reaction.msx"
+license = "MIT"
+sha256 = "0d8c2997c7734c2097299e920664b2ef5d8cd3d289337c1d2b62e950869beb39"
+
+[[files]]
+name = "Net3_mod.inp"
+role = "inp"
+note = "Network"
+repository = "USEPA/msx_tools"
+path = "input_files/Net3_mod.inp"
+url = "https://github.com/USEPA/msx_tools/blob/HEAD/input_files/Net3_mod.inp"
+license = "MIT"
+sha256 = "31ca4881df31675dabac2ae1d6e35c9287603a83f2c2dc0f94b7df325ce53e98"

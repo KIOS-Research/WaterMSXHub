@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chlorine Decay in Net2 | WaterMSXHub</title>
+<link rel="icon" href="../static/favicon.svg">
+<link rel="stylesheet" href="../static/libs/bootstrap.min.css">
+<link rel="stylesheet" href="../static/css/styles.css">
+</head>
+<body>
+<a class="skip-to-main-content-link" href="#main-content">Skip to main content</a>
+<nav class="navbar navbar-expand navbar-dark background-layer flex-wrap">
+<a class="navbar-brand" href="../index.html"><img src="../static/logo.svg" alt="" width="30" height="30"> WaterMSXHub</a>
+<ul class="navbar-nav flex-wrap mr-auto"><li class="nav-item active"><a class="nav-link" href="../index.html"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-database-fill" viewBox="0 0 16 16">
+  <path d="M3.904 1.777C4.978 1.289 6.427 1 8 1s3.022.289 4.096.777C13.125 2.245 14 2.993 14 4s-.875 1.755-1.904 2.223C11.022 6.711 9.573 7 8 7s-3.022-.289-4.096-.777C2.875 5.755 2 5.007 2 4s.875-1.755 1.904-2.223"/>
+  <path d="M2 6.161V7c0 1.007.875 1.755 1.904 2.223C4.978 9.71 6.427 10 8 10s3.022-.289 4.096-.777C13.125 8.755 14 8.007 14 7v-.839c-.457.432-1.004.751-1.49.972C11.278 7.693 9.682 8 8 8s-3.278-.307-4.51-.867c-.486-.22-1.033-.54-1.49-.972"/>
+  <path d="M2 9.161V10c0 1.007.875 1.755 1.904 2.223C4.978 12.711 6.427 13 8 13s3.022-.289 4.096-.777C13.125 11.755 14 11.007 14 10v-.839c-.457.432-1.004.751-1.49.972-1.232.56-2.828.867-4.51.867s-3.278-.307-4.51-.867c-.486-.22-1.033-.54-1.49-.972"/>
+  <path d="M2 12.161V13c0 1.007.875 1.755 1.904 2.223C4.978 15.711 6.427 16 8 16s3.022-.289 4.096-.777C13.125 14.755 14 14.007 14 13v-.839c-.457.432-1.004.751-1.49.972-1.232.56-2.828.867-4.51.867s-3.278-.307-4.51-.867c-.486-.22-1.033-.54-1.49-.972"/>
+</svg> Models</a></li><li class="nav-item active"><a class="nav-link" href="https://github.com/KIOS-Research/WaterMSXHub#readme"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-book-half" viewBox="0 0 16 16">
+  <path d="M8.5 2.687c.654-.689 1.782-.886 3.112-.752 1.234.124 2.503.523 3.388.893v9.923c-.918-.35-2.107-.692-3.287-.81-1.094-.111-2.278-.039-3.213.492zM8 1.783C7.015.936 5.587.81 4.287.94c-1.514.153-3.042.672-3.994 1.105A.5.5 0 0 0 0 2.5v11a.5.5 0 0 0 .707.455c.882-.4 2.303-.881 3.68-1.02 1.409-.142 2.59.087 3.223.877a.5.5 0 0 0 .78 0c.633-.79 1.814-1.019 3.222-.877 1.378.139 2.8.62 3.681 1.02A.5.5 0 0 0 16 13.5v-11a.5.5 0 0 0-.293-.455c-.952-.433-2.48-.952-3.994-1.105C10.413.809 8.985.936 8 1.783"/>
+</svg> Documentation</a></li><li class="nav-item active"><a class="nav-link" href="https://github.com/KIOS-Research/WaterMSXHub"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-github" viewBox="0 0 16 16">
+  <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"/>
+</svg> WaterMSXHub on GitHub</a></li></ul>
+
+</nav>
+<main class="container-fluid"><div class="row"><div class="col-md-3 col-xl-2 background-layer-light"><h1 class="h4">Chlorine Decay in Net2</h1><div class="mt-1"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-calendar-event-fill" viewBox="0 0 16 16">
+  <path d="M4 .5a.5.5 0 0 0-1 0V1H2a2 2 0 0 0-2 2v1h16V3a2 2 0 0 0-2-2h-1V.5a.5.5 0 0 0-1 0V1H4zM16 14V5H0v9a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2m-3.5-7h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5v-1a.5.5 0 0 1 .5-.5"/>
+</svg> <i>Reference year: </i><span class="badge badge-pill badge-info">2023</span></div><div class="mt-1"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-link" viewBox="0 0 16 16">
+  <path d="M6.354 5.5H4a3 3 0 0 0 0 6h3a3 3 0 0 0 2.83-4H9q-.13 0-.25.031A2 2 0 0 1 7 10.5H4a2 2 0 1 1 0-4h1.535c.218-.376.495-.714.82-1z"/>
+  <path d="M9 5.5a3 3 0 0 0-2.83 4h1.098A2 2 0 0 1 9 6.5h3a2 2 0 1 1 0 4h-1.535a4 4 0 0 1-.82 1H12a3 3 0 1 0 0-6z"/>
+</svg> <i>DOI: </i><span class="badge badge-pill badge-warning">Not available</span></div><div class="mt-1"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-c-circle-fill" viewBox="0 0 16 16">
+  <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M8.146 4.992c.961 0 1.641.633 1.729 1.512h1.295v-.088c-.094-1.518-1.348-2.572-3.03-2.572-2.068 0-3.269 1.377-3.269 3.638v1.073c0 2.267 1.178 3.603 3.27 3.603 1.675 0 2.93-1.02 3.029-2.467v-.093H9.875c-.088.832-.75 1.418-1.729 1.418-1.224 0-1.927-.891-1.927-2.461v-1.06c0-1.583.715-2.503 1.927-2.503"/>
+</svg> <i>License: </i><span class="badge badge-pill badge-info">MIT</span></div><div class="mt-1"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-link" viewBox="0 0 16 16">
+  <path d="M6.354 5.5H4a3 3 0 0 0 0 6h3a3 3 0 0 0 2.83-4H9q-.13 0-.25.031A2 2 0 0 1 7 10.5H4a2 2 0 1 1 0-4h1.535c.218-.376.495-.714.82-1z"/>
+  <path d="M9 5.5a3 3 0 0 0-2.83 4h1.098A2 2 0 0 1 9 6.5h3a2 2 0 1 1 0 4h-1.535a4 4 0 0 1-.82 1H12a3 3 0 1 0 0-6z"/>
+</svg> <i>Link: </i><a class="badge badge-pill badge-primary" href="https://github.com/OpenWaterAnalytics/epanet-msx/blob/HEAD/example-api/legacy-examples/Net2-CL2/net2-cl2.msx">External webpage</a></div><div class="mt-1"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-play-circle-fill" viewBox="0 0 16 16">
+  <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M6.79 5.093A.5.5 0 0 0 6 5.5v5a.5.5 0 0 0 .79.407l3.5-2.5a.5.5 0 0 0 0-.814z"/>
+</svg> <i>Simulation: </i><span class="badge badge-success">✓ Runs</span></div><div class="mt-5"><a class="btn btn-primary btn-sm mb-1" href="../static/models/chlorine-net2/net2-cl2.msx" download><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-download" viewBox="0 0 16 16">
+  <path d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5"/>
+  <path d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708z"/>
+</svg> Download MSX</a> <a class="btn btn-primary btn-sm mb-1" href="../static/models/chlorine-net2/net2-cl2.inp" download><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-download" viewBox="0 0 16 16">
+  <path d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5"/>
+  <path d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708z"/>
+</svg> Download INP</a> </div></div><div class="col-md-9 col-xl-10" id="main-content"><h2>Description</h2><p>Bulk and wall chlorine decay in EPANET example network Net2. The wall reaction is limited by mass transfer. The network file describes the same decay for EPANET, so the two engines can be compared. Small differences are expected, because the MSX file uses the turbulent mass transfer equation in every flow regime.</p><p><b>Why this network:</b> Distributed together, and described as one example in the upstream readme.</p><p>The network Net2 has 35 junctions, 40 pipes, 1 tank.</p><figure class="network"><svg viewBox="0 0 235 400" style="max-width:235px" role="img" aria-label="Map of the network"><polyline points="63.4,380.0 54.7,310.6"/><polyline points="54.7,310.6 54.7,288.9"/><polyline points="54.7,310.6 20.0,306.3"/><polyline points="20.0,306.3 33.0,275.9"/><polyline points="33.0,275.9 54.7,288.9"/><polyline points="54.7,288.9 93.7,297.6"/><polyline points="93.7,297.6 128.4,228.2"/><polyline points="128.4,228.2 137.1,267.2"/><polyline points="128.4,228.2 128.4,215.2"/><polyline points="137.1,267.2 132.8,297.6"/><polyline points="128.4,215.2 132.8,184.8"/><polyline points="132.8,184.8 141.4,137.1"/><polyline points="141.4,137.1 137.1,119.8"/><polyline points="137.1,119.8 137.1,111.1"/><polyline points="137.1,111.1 132.8,98.1"/><polyline points="137.1,119.8 89.4,115.4"/><polyline points="132.8,98.1 89.4,98.1"/><polyline points="89.4,115.4 89.4,98.1"/><polyline points="89.4,98.1 72.0,102.4"/><polyline points="72.0,102.4 72.0,119.8"/><polyline points="89.4,115.4 63.4,141.4"/><polyline points="137.1,111.1 167.5,102.4"/><polyline points="167.5,102.4 193.5,128.4"/><polyline points="193.5,128.4 206.5,98.1"/><polyline points="167.5,102.4 206.5,98.1"/><polyline points="132.8,89.4 124.1,76.4"/><polyline points="132.8,98.1 132.8,89.4"/><polyline points="124.1,76.4 124.1,67.7"/><polyline points="124.1,67.7 115.4,67.7"/><polyline points="124.1,67.7 132.8,50.4"/><polyline points="132.8,50.4 141.4,20.0"/><polyline points="141.4,20.0 154.5,24.3"/><polyline points="154.5,24.3 184.8,28.7"/><polyline points="206.5,98.1 215.2,80.7"/><polyline points="215.2,80.7 215.2,63.4"/><polyline points="72.0,119.8 63.4,141.4"/><polyline points="154.5,24.3 158.8,46.0"/><polyline points="158.8,46.0 176.1,50.4"/><polyline points="184.8,28.7 158.8,46.0"/><polyline points="184.8,28.7 202.2,20.0"/><circle cx="63.4" cy="380.0" r="2.5"><title>1</title></circle><circle cx="54.7" cy="310.6" r="2.5"><title>2</title></circle><circle cx="20.0" cy="306.3" r="2.5"><title>3</title></circle><circle cx="33.0" cy="275.9" r="2.5"><title>4</title></circle><circle cx="54.7" cy="288.9" r="2.5"><title>5</title></circle><circle cx="93.7" cy="297.6" r="2.5"><title>6</title></circle><circle cx="128.4" cy="228.2" r="2.5"><title>7</title></circle><circle cx="137.1" cy="267.2" r="2.5"><title>8</title></circle><circle cx="128.4" cy="215.2" r="2.5"><title>9</title></circle><circle cx="132.8" cy="297.6" r="2.5"><title>10</title></circle><circle cx="132.8" cy="184.8" r="2.5"><title>11</title></circle><circle cx="141.4" cy="137.1" r="2.5"><title>12</title></circle><circle cx="137.1" cy="119.8" r="2.5"><title>13</title></circle><circle cx="137.1" cy="111.1" r="2.5"><title>14</title></circle><circle cx="132.8" cy="98.1" r="2.5"><title>15</title></circle><circle cx="89.4" cy="115.4" r="2.5"><title>16</title></circle><circle cx="89.4" cy="98.1" r="2.5"><title>17</title></circle><circle cx="72.0" cy="102.4" r="2.5"><title>18</title></circle><circle cx="63.4" cy="141.4" r="2.5"><title>19</title></circle><circle cx="167.5" cy="102.4" r="2.5"><title>20</title></circle><circle cx="193.5" cy="128.4" r="2.5"><title>21</title></circle><circle cx="206.5" cy="98.1" r="2.5"><title>22</title></circle><circle cx="124.1" cy="76.4" r="2.5"><title>23</title></circle><circle cx="132.8" cy="89.4" r="2.5"><title>24</title></circle><circle cx="124.1" cy="67.7" r="2.5"><title>25</title></circle><circle cx="141.4" cy="20.0" r="2.5"><title>27</title></circle><circle cx="184.8" cy="28.7" r="2.5"><title>28</title></circle><circle cx="154.5" cy="24.3" r="2.5"><title>29</title></circle><circle cx="176.1" cy="50.4" r="2.5"><title>30</title></circle><circle cx="132.8" cy="50.4" r="2.5"><title>31</title></circle><circle cx="72.0" cy="119.8" r="2.5"><title>32</title></circle><circle cx="215.2" cy="80.7" r="2.5"><title>33</title></circle><circle cx="215.2" cy="63.4" r="2.5"><title>34</title></circle><circle cx="158.8" cy="46.0" r="2.5"><title>35</title></circle><circle cx="202.2" cy="20.0" r="2.5"><title>36</title></circle><path class="tank" d="M115.4 59.7l8 14h-16z"><title>26</title></path></svg><figcaption>▲ tank, ● junction</figcaption></figure><h2>How to Use</h2><p>Download net2-cl2.inp and net2-cl2.msx and open them together in any software that supports EPANET-MSX.</p><h3>Command line</h3><pre>runepanetmsx net2-cl2.inp net2-cl2.msx report.rpt</pre><h3>Usage in Python</h3><p>With <a href="https://github.com/OpenWaterAnalytics/EPyT">EPyT</a> (<code>pip install "epyt&gt;=2.3.5.5"</code>):</p><pre>from epyt import epanet
+
+d = epanet(&quot;net2-cl2.inp&quot;)
+d.loadMSXFile(&quot;net2-cl2.msx&quot;)
+result = d.getMSXComputedQualityNode()
+print(d.getMSXSpeciesNameID())
+print(result.Time, result.Quality)
+d.unloadMSX()
+d.unload()
+</pre><h2>Simulation</h2><p>net2-cl2.msx on net2-cl2.inp, 55 hours, at node <b>7</b>, where the species change the most. Wall species are not shown, since they exist in pipes only. Run with EPANET 2.3.5 and EPANET-MSX from EPyT 2.3.5.4. A run shows that the files work together. It does not validate the chemistry.</p><div class="charts"><figure class="chart" data-points="[[50.0, 37.7, 0.0, 0.5], [54.7, 50.4, 1.0, 0.42826], [59.5, 14.4, 2.0, 0.63201], [64.2, 16.0, 3.0, 0.62278], [68.9, 12.0, 4.0, 0.64558], [73.6, 11.9, 5.0, 0.64586], [78.4, 11.8, 6.0, 0.64664], [83.1, 16.0, 7.0, 0.6226], [87.8, 26.6, 8.0, 0.56259], [92.5, 33.9, 9.0, 0.52158], [97.3, 49.3, 10.0, 0.4342], [102.0, 107.9, 11.0, 0.10222], [106.7, 109.4, 12.0, 0.093796], [111.5, 27.1, 13.0, 0.56026], [116.2, 15.4, 14.0, 0.62639], [120.9, 11.2, 15.0, 0.64999], [125.6, 10.1, 16.0, 0.65603], [130.4, 10.1, 17.0, 0.65655], [135.1, 17.3, 18.0, 0.61532], [139.8, 22.9, 19.0, 0.58402], [144.5, 32.8, 20.0, 0.52776], [149.3, 44.8, 21.0, 0.45982], [154.0, 58.8, 22.0, 0.38025], [158.7, 108.2, 23.0, 0.10058], [163.5, 107.5, 24.0, 0.10493], [168.2, 64.5, 25.0, 0.348], [172.9, 16.1, 26.0, 0.62227], [177.6, 16.3, 27.0, 0.62091], [182.4, 13.0, 28.0, 0.63967], [187.1, 12.5, 29.0, 0.64287], [191.8, 12.5, 30.0, 0.6428], [196.5, 12.7, 31.0, 0.64169], [201.3, 18.8, 32.0, 0.60698], [206.0, 30.8, 33.0, 0.53901], [210.7, 44.5, 34.0, 0.46136], [215.5, 56.4, 35.0, 0.39391], [220.2, 106.0, 36.0, 0.11315], [224.9, 107.7, 37.0, 0.10377], [229.6, 52.9, 38.0, 0.41366], [234.4, 15.3, 39.0, 0.62667], [239.1, 13.4, 40.0, 0.63735], [243.8, 10.0, 41.0, 0.65685], [248.5, 10.1, 42.0, 0.65636], [253.3, 19.4, 43.0, 0.60366], [258.0, 27.1, 44.0, 0.55996], [262.7, 39.8, 45.0, 0.48786], [267.5, 52.1, 46.0, 0.41869], [272.2, 69.1, 47.0, 0.32195], [276.9, 105.4, 48.0, 0.11673], [281.6, 106.9, 49.0, 0.1081], [286.4, 55.9, 50.0, 0.397], [291.1, 13.7, 51.0, 0.63581], [295.8, 15.8, 52.0, 0.62376], [300.5, 11.9, 53.0, 0.64589], [305.3, 11.8, 54.0, 0.64668], [310.0, 11.8, 55.0, 0.64671]]"><figcaption>CL2 <small>MG</small></figcaption><span class="tip"></span><svg viewBox="0 0 320 150" role="img" aria-label="CL2 over time, from 0.0938 to 0.657"><line class="grid" x1="50" x2="310" y1="126.0" y2="126.0"/><text x="45" y="130.0" text-anchor="end">0</text><line class="grid" x1="50" x2="310" y1="68.0" y2="68.0"/><text x="45" y="72.0" text-anchor="end">0.328</text><line class="grid" x1="50" x2="310" y1="10.0" y2="10.0"/><text x="45" y="14.0" text-anchor="end">0.657</text><text x="50" y="144">0 h</text><text x="310" y="144" text-anchor="end">55 h</text><line class="cross" y1="10" y2="126"/><path class="line" d="M50.0 37.7L54.7 50.4L59.5 14.4L64.2 16.0L68.9 12.0L73.6 11.9L78.4 11.8L83.1 16.0L87.8 26.6L92.5 33.9L97.3 49.3L102.0 107.9L106.7 109.4L111.5 27.1L116.2 15.4L120.9 11.2L125.6 10.1L130.4 10.1L135.1 17.3L139.8 22.9L144.5 32.8L149.3 44.8L154.0 58.8L158.7 108.2L163.5 107.5L168.2 64.5L172.9 16.1L177.6 16.3L182.4 13.0L187.1 12.5L191.8 12.5L196.5 12.7L201.3 18.8L206.0 30.8L210.7 44.5L215.5 56.4L220.2 106.0L224.9 107.7L229.6 52.9L234.4 15.3L239.1 13.4L243.8 10.0L248.5 10.1L253.3 19.4L258.0 27.1L262.7 39.8L267.5 52.1L272.2 69.1L276.9 105.4L281.6 106.9L286.4 55.9L291.1 13.7L295.8 15.8L300.5 11.9L305.3 11.8L310.0 11.8"/><circle class="dot" r="4"/></svg></figure></div><p class="mt-2"><a href="../static/models/chlorine-net2/run.json" download="chlorine-net2-run.json">Download the results (JSON)</a></p><h2>Species</h2><div class="table-responsive"><table class="table table-sm"><thead><tr><th scope="col">Name</th><th scope="col">Type</th><th scope="col">Units</th><th scope="col">Comment</th></tr></thead><tbody><tr><td><code>CL2</code></td><td>Bulk</td><td>MG</td><td></td></tr></tbody></table></div><h2>Reactions</h2><h3>In pipes</h3><div class="table-responsive"><table class="table table-sm"><thead><tr><th scope="col">Type</th><th scope="col">Species</th><th scope="col">Expression</th></tr></thead><tbody><tr><td>Rate</td><td><code>CL2</code></td><td><code>-Kb*CL2 - (4/D)*Kw*Kf/(Kw+Kf)*CL2</code></td></tr></tbody></table></div><h3>In tanks</h3><div class="table-responsive"><table class="table table-sm"><thead><tr><th scope="col">Type</th><th scope="col">Species</th><th scope="col">Expression</th></tr></thead><tbody><tr><td>Rate</td><td><code>CL2</code></td><td><code>-Kb*CL2</code></td></tr></tbody></table></div><h3>Terms</h3><div class="table-responsive"><table class="table table-sm"><thead><tr><th scope="col">Name</th><th scope="col">Expression</th><th scope="col">Comment</th></tr></thead><tbody><tr><td><code>Kf</code></td><td><code>1.5826e-4 * RE^0.88 / D</code></td><td></td></tr></tbody></table></div><h3>Coefficients</h3><div class="table-responsive"><table class="table table-sm"><thead><tr><th scope="col">Name</th><th scope="col">Type</th><th scope="col">Value</th><th scope="col">Comment</th></tr></thead><tbody><tr><td><code>Kb</code></td><td>Parameter</td><td>0.3</td><td></td></tr><tr><td><code>Kw</code></td><td>Parameter</td><td>1.0</td><td></td></tr></tbody></table></div><h3>Options</h3><div class="table-responsive"><table class="table table-sm"><thead><tr><th scope="col">Option</th><th scope="col">Value</th></tr></thead><tbody><tr><td>AREA_UNITS</td><td>FT2</td></tr><tr><td>RATE_UNITS</td><td>DAY</td></tr><tr><td>SOLVER</td><td>EUL</td></tr><tr><td>TIMESTEP</td><td>300</td></tr><tr><td>RTOL</td><td>0.001</td></tr><tr><td>ATOL</td><td>0.001</td></tr></tbody></table></div><h2>Files</h2><div class="table-responsive"><table class="table table-sm"><thead><tr><th scope="col">File</th><th scope="col">Note</th><th scope="col">Run</th><th scope="col">License</th><th scope="col">Source</th></tr></thead><tbody><tr><td><a href="../static/models/chlorine-net2/net2-cl2.msx" download>net2-cl2.msx</a></td><td>Main file</td><td><span class="badge badge-success">✓ Runs</span></td><td><a href="../static/licenses/OpenWaterAnalytics-epanet-msx.txt">MIT</a></td><td><a href="https://github.com/OpenWaterAnalytics/epanet-msx/blob/HEAD/example-api/legacy-examples/Net2-CL2/net2-cl2.msx">OpenWaterAnalytics/epanet-msx</a></td></tr><tr><td><a href="../static/models/chlorine-net2/net2-cl2-gc.msx" download>net2-cl2-gc.msx</a></td><td>Same model with COMPILER GC</td><td><span class="badge badge-success">✓ Runs</span></td><td><a href="../static/licenses/OpenWaterAnalytics-epanet-msx.txt">MIT</a></td><td><a href="https://github.com/OpenWaterAnalytics/epanet-msx/blob/HEAD/example-api/legacy-examples/Net2-CL2/net2-cl2-gc.msx">OpenWaterAnalytics/epanet-msx</a></td></tr><tr><td><a href="../static/models/chlorine-net2/net2-cl2-vc.msx" download>net2-cl2-vc.msx</a></td><td>Same model with COMPILER VC</td><td><span class="badge badge-success">✓ Runs</span></td><td><a href="../static/licenses/OpenWaterAnalytics-epanet-msx.txt">MIT</a></td><td><a href="https://github.com/OpenWaterAnalytics/epanet-msx/blob/HEAD/example-api/legacy-examples/Net2-CL2/net2-cl2-vc.msx">OpenWaterAnalytics/epanet-msx</a></td></tr><tr><td><a href="../static/models/chlorine-net2/net2-cl2.inp" download>net2-cl2.inp</a></td><td>Network</td><td></td><td><a href="../static/licenses/OpenWaterAnalytics-epanet-msx.txt">MIT</a></td><td><a href="https://github.com/OpenWaterAnalytics/epanet-msx/blob/HEAD/example-api/legacy-examples/Net2-CL2/net2-cl2.inp">OpenWaterAnalytics/epanet-msx</a></td></tr><tr><td><a href="https://github.com/OpenWaterAnalytics/epanet-matlab/blob/HEAD/Test/net2-cl2.msx">net2-cl2.msx (3600 s time step)</a></td><td>No licence found upstream, so the file is linked and not copied.</td><td></td><td></td><td>External link</td></tr></tbody></table></div><details><summary>Show net2-cl2.msx</summary><pre>[TITLE]
+NET2 Chlorine Example
+
+
+[OPTIONS]
+AREA_UNITS  FT2
+RATE_UNITS  DAY
+SOLVER      EUL
+TIMESTEP    300
+RTOL        0.001
+ATOL        0.001
+
+
+[SPECIES]
+BULK        CL2    MG  0.01 0.001
+
+
+[COEFFICIENTS]
+PARAMETER   Kb     0.3
+PARAMETER   Kw     1.0
+
+
+[TERMS]
+Kf     1.5826e-4 * RE^0.88 / D
+
+[PIPE]
+RATE        CL2    -Kb*CL2 - (4/D)*Kw*Kf/(Kw+Kf)*CL2
+
+
+[TANK]
+RATE        CL2    -Kb*CL2
+
+
+[SOURCES]
+;CONC/MASS/FLOW/SETPOINT   &lt;nodeID&gt;      &lt;specieID&gt;     &lt;strength&gt;     (&lt;tseriesID&gt;)
+CONC                          1             CL2           0.8
+
+
+[QUALITY]
+GLOBAL          CL2   0.5
+NODE      26    CL2   0.1
+
+[PARAMETERS]
+;PIPE        &lt;pipeID&gt;      &lt;paramID&gt;     &lt;value&gt;
+;TANK        &lt;tankID&gt;      &lt;paramID&gt;     &lt;value&gt;
+
+[REPORT]
+NODES  2  20  23  26
+SPECIE CL2 YES
+</pre></details><h2>Reference</h2><p>Shang, F., Rossman, L. A., and Uber, J. G. (2023). EPANET-MSX 2.0 User Manual, Section 5.2. EPA/600/R-22/199. U.S. Environmental Protection Agency, Cincinnati, OH. <a href="https://cfpub.epa.gov/si/si_public_file_download.cfm?p_download_id=547058&amp;Lab=CESER" aria-label="Open the reference"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-link" viewBox="0 0 16 16">
+  <path d="M6.354 5.5H4a3 3 0 0 0 0 6h3a3 3 0 0 0 2.83-4H9q-.13 0-.25.031A2 2 0 0 1 7 10.5H4a2 2 0 1 1 0-4h1.535c.218-.376.495-.714.82-1z"/>
+  <path d="M9 5.5a3 3 0 0 0-2.83 4h1.098A2 2 0 0 1 9 6.5h3a2 2 0 1 1 0 4h-1.535a4 4 0 0 1-.82 1H12a3 3 0 1 0 0-6z"/>
+</svg></a></p></div></div></main>
+<footer class="text-center text-white background-layer p-3">© WaterMSXHub Developers. Layout based on
+<a class="text-white" href="https://github.com/WaterFutures/WaterBenchmarkHub"><u>WaterBenchmarkHub</u></a>
+(<a class="text-white" href="../static/licenses/WaterBenchmarkHub.txt"><u>MIT</u></a>)</footer>
+<script src="../static/js/controller.js"></script>
+</body>
+</html>

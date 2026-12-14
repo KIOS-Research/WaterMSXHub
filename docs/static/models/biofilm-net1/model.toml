@@ -1,0 +1,34 @@
+title = "Bacterial Regrowth in Net1"
+summary = "Free and attached bacteria grow on organic substrate and are inhibited by chlorine."
+description = "Bacterial regrowth model with chlorine, organic substrate, free biomass and attached biomass. The file also reports water age, velocity and the growth and inhibition terms of the attached biomass."
+chemistry = ["Biofilm", "Chlorine"]
+network = "Net1"
+pairing = "Distributed in the same folder, and the file is named after Net1."
+
+[[files]]
+name = "bacteria_net1.msx"
+role = "msx"
+note = "Main file"
+repository = "mfrankel923/MSXPY"
+path = "INP_and_MSX_Files/bacteria_net1.msx"
+url = "https://github.com/mfrankel923/MSXPY/blob/HEAD/INP_and_MSX_Files/bacteria_net1.msx"
+license = "MIT"
+sha256 = "bfb1c0ff5ce1dd4461d58beafb2b412415a39f872b6759d7025272545f25c65c"
+
+[[files]]
+name = "Net1.inp"
+role = "inp"
+note = "Network"
+repository = "mfrankel923/MSXPY"
+path = "INP_and_MSX_Files/Net1.inp"
+url = "https://github.com/mfrankel923/MSXPY/blob/HEAD/INP_and_MSX_Files/Net1.inp"
+license = "MIT"
+sha256 = "21ad90b165fa4d39043567b86dd786f75bfe8cf25ea002d6852ea67afeb42679"
+
+[[references]]
+text = "Zhang, W., Miller, C. T., and DiGiano, F. A. (2004). Bacterial Regrowth Model for Water Distribution Systems Incorporating Alternating Split-Operator Solution Technique. Journal of Environmental Engineering, 130(9), 932-941."
+doi = "10.1061/(ASCE)0733-9372(2004)130:9(932)"
+
+[[references]]
+text = "Shang, F., Rossman, L. A., and Uber, J. G. (2023). EPANET-MSX 2.0 User Manual, Section 5.4. EPA/600/R-22/199. U.S. Environmental Protection Agency, Cincinnati, OH."
+url = "https://cfpub.epa.gov/si/si_public_file_download.cfm?p_download_id=547058&Lab=CESER"

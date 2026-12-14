@@ -1,0 +1,54 @@
+title = "Batch Chloramine Decay"
+summary = "Chloramine auto-decomposition to ammonia in a batch reactor."
+description = "Auto-decomposition of monochloramine in a batch reactor, represented by a tank connected to a node with zero demand. The carbonate and acid-base species are solved as equilibrium expressions. The decay model is taken from Vikesland et al."
+chemistry = ["Chloramines"]
+network = "Batch reactor"
+pairing = "Distributed together, and described as one example in the upstream readme."
+
+[[files]]
+name = "batch-nh2cl.msx"
+role = "msx"
+note = "Main file"
+repository = "OpenWaterAnalytics/epanet-msx"
+path = "example-api/legacy-examples/Batch-NH2Cl/batch-nh2cl.msx"
+url = "https://github.com/OpenWaterAnalytics/epanet-msx/blob/HEAD/example-api/legacy-examples/Batch-NH2Cl/batch-nh2cl.msx"
+license = "MIT"
+sha256 = "b3d84e07a6e6d0a7c9c0e5bc54f1e528018b05cb04d74a4965785baaaa166e4f"
+
+[[files]]
+name = "batch-nh2cl-gc.msx"
+role = "msx"
+note = "Same model with COMPILER GC"
+repository = "OpenWaterAnalytics/epanet-msx"
+path = "example-api/legacy-examples/Batch-NH2Cl/batch-nh2cl-gc.msx"
+url = "https://github.com/OpenWaterAnalytics/epanet-msx/blob/HEAD/example-api/legacy-examples/Batch-NH2Cl/batch-nh2cl-gc.msx"
+license = "MIT"
+sha256 = "093f006dee1567a7bdeedf8408bb9e0b12631add679fbd5704d9dc50dbac63ee"
+
+[[files]]
+name = "batch-nh2cl-vc.msx"
+role = "msx"
+note = "Same model with COMPILER VC"
+repository = "OpenWaterAnalytics/epanet-msx"
+path = "example-api/legacy-examples/Batch-NH2Cl/batch-nh2cl-vc.msx"
+url = "https://github.com/OpenWaterAnalytics/epanet-msx/blob/HEAD/example-api/legacy-examples/Batch-NH2Cl/batch-nh2cl-vc.msx"
+license = "MIT"
+sha256 = "650b26a2d3998436096708a12f192d7bb4d12077d8ed846a2b58dd34f1b5ad0f"
+
+[[files]]
+name = "batch-nh2cl.inp"
+role = "inp"
+note = "Network"
+repository = "OpenWaterAnalytics/epanet-msx"
+path = "example-api/legacy-examples/Batch-NH2Cl/batch-nh2cl.inp"
+url = "https://github.com/OpenWaterAnalytics/epanet-msx/blob/HEAD/example-api/legacy-examples/Batch-NH2Cl/batch-nh2cl.inp"
+license = "MIT"
+sha256 = "6124460e6efea407296e6a82c021aa68d56c73c7941998b59068d1174b9d14d9"
+
+[[references]]
+text = "Vikesland, P. J., Ozekin, K., and Valentine, R. L. (2001). Monochloramine Decay in Model and Distribution System Waters. Water Research, 35(7), 1766-1776."
+doi = "10.1016/S0043-1354(00)00406-1"
+
+[[references]]
+text = "Shang, F., Rossman, L. A., and Uber, J. G. (2023). EPANET-MSX 2.0 User Manual, Section 5.5. EPA/600/R-22/199. U.S. Environmental Protection Agency, Cincinnati, OH."
+url = "https://cfpub.epa.gov/si/si_public_file_download.cfm?p_download_id=547058&Lab=CESER"

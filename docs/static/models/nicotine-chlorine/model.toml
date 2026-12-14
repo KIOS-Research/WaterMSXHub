@@ -1,0 +1,40 @@
+title = "Nicotine and Chlorine Reaction"
+summary = "Nicotine injected into chlorinated water consumes free chlorine."
+description = "Second-order reaction of nicotine with free chlorine, next to first-order chlorine decay. Nicotine is injected at node InjPort with a time pattern. The files use the dispersion options of EPANET-MSX 2.0."
+chemistry = ["Nicotine", "Chlorine"]
+network = "Pipe loop"
+pairing = "The injection node InjPort exists in this network, and its header names the nicotine project."
+
+[[files]]
+name = "temp.msx"
+role = "msx"
+note = "Main file, with a 10 minute injection and COMPILER VC"
+repository = "USEPA/msx_tools"
+path = "temp.msx"
+url = "https://github.com/USEPA/msx_tools/blob/HEAD/temp.msx"
+license = "MIT"
+sha256 = "9a4068c9fb53cdf4bb0f4cf93319870e3a1b1b51fed2986ed1b9167f7f0e7a0e"
+
+[[files]]
+name = "new.msx"
+role = "msx"
+note = "Other rate constants, and an injection pattern with only zeros"
+repository = "USEPA/msx_tools"
+path = "new.msx"
+url = "https://github.com/USEPA/msx_tools/blob/HEAD/new.msx"
+license = "MIT"
+sha256 = "08e33abe6bb15999f9484e8776fb4bb2370f5f44af7290aceb31c0f7daa1ee04"
+
+[[files]]
+name = "updated.inp"
+role = "inp"
+note = "Network"
+repository = "USEPA/msx_tools"
+path = "input_files/updated.inp"
+url = "https://github.com/USEPA/msx_tools/blob/HEAD/input_files/updated.inp"
+license = "MIT"
+sha256 = "aa466156defac95990bae2ad850e8b4148db3efced59d786c634bd66de844311"
+
+[[references]]
+text = "Burkhardt, J. B., Burkhart, B., and Shang, F. (2023). Modeling Nicotine-Induced Chlorine Loss in Drinking Water Using Updated EPANET-MSX. Journal of Environmental Engineering, 149(12), 04023086."
+doi = "10.1061/JOEEDU.EEENG-7433"

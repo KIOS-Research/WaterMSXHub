@@ -1,0 +1,3 @@
+# Keep the exact bytes, since the files have checksums and tests compare the generated pages.
+docs/** -text
+src/database.json -text

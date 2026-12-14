@@ -1,0 +1,20 @@
+title = "Lead Dissolution in Premise Plumbing"
+summary = "Lead dissolves from a lead pipe towards a saturation concentration."
+description = "Lead is released from the wall of selected pipes, at a rate that falls to zero as the water approaches the saturation concentration. The pipe parameter F selects the lead pipes. The file uses the dispersion options of EPANET-MSX 2.0."
+chemistry = ["Lead"]
+network = "No network"
+pairing = "No network is distributed with this file."
+
+[[files]]
+name = "lead_test.msx"
+role = "msx"
+note = "Main file"
+repository = "USEPA/msx_tools"
+path = "lead_test.msx"
+url = "https://github.com/USEPA/msx_tools/blob/HEAD/lead_test.msx"
+license = "MIT"
+sha256 = "0ad223236021c0b468dba5af07f16c3ca32a4ba8f42aa46bc50b3d004d5418cf"
+
+[[references]]
+text = "Burkhardt, J. B., Woo, H., Mason, J., Shang, F., Triantafyllidou, S., Schock, M. R., Lytle, D., and Murray, R. (2020). Framework for Modeling Lead in Premise Plumbing Systems Using EPANET. Journal of Water Resources Planning and Management, 146(12), 04020094."
+doi = "10.1061/(ASCE)WR.1943-5452.0001304"

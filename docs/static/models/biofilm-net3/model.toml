@@ -1,0 +1,54 @@
+title = "Two-Source Biofilm Model in Net3"
+summary = "Bacterial regrowth in Net3, with chlorine decay that depends on the mix of two sources."
+description = "Bacterial regrowth in EPANET example network Net3. A tracer gives the share of water from each source, and the chlorine decay coefficient follows from it. Free and attached biomass grow on organic substrate, and deposition and detachment exchange biomass between the water and the wall."
+chemistry = ["Biofilm", "Chlorine"]
+network = "Net3"
+pairing = "Distributed together, and described as one example in the upstream readme."
+
+[[files]]
+name = "net3-bio.msx"
+role = "msx"
+note = "Main file"
+repository = "OpenWaterAnalytics/EPANET-Matlab-Toolkit"
+path = "networks/epanet-example-networks/msx-examples/Net3-Bio/net3-bio.msx"
+url = "https://github.com/OpenWaterAnalytics/EPANET-Matlab-Toolkit/blob/d807195772188f1faf6400ad8837df77f4bb5101/networks/epanet-example-networks/msx-examples/Net3-Bio/net3-bio.msx"
+license = "EUPL-1.2"
+sha256 = "0fc7eafe3f1a59b11172e9fcdb397315ed050825b363de4f25cbe5db1d09afd6"
+
+[[files]]
+name = "net3-bio-gc.msx"
+role = "msx"
+note = "Same model with COMPILER GC"
+repository = "OpenWaterAnalytics/EPANET-Matlab-Toolkit"
+path = "networks/epanet-example-networks/msx-examples/Net3-Bio/net3-bio-gc.msx"
+url = "https://github.com/OpenWaterAnalytics/EPANET-Matlab-Toolkit/blob/d807195772188f1faf6400ad8837df77f4bb5101/networks/epanet-example-networks/msx-examples/Net3-Bio/net3-bio-gc.msx"
+license = "EUPL-1.2"
+sha256 = "0a0631c62ec004a9553da04674cca27e61a52fade7b5dcc6950d4268b923813b"
+
+[[files]]
+name = "net3-bio-vc.msx"
+role = "msx"
+note = "Same model with COMPILER VC"
+repository = "OpenWaterAnalytics/EPANET-Matlab-Toolkit"
+path = "networks/epanet-example-networks/msx-examples/Net3-Bio/net3-bio-vc.msx"
+url = "https://github.com/OpenWaterAnalytics/EPANET-Matlab-Toolkit/blob/d807195772188f1faf6400ad8837df77f4bb5101/networks/epanet-example-networks/msx-examples/Net3-Bio/net3-bio-vc.msx"
+license = "EUPL-1.2"
+sha256 = "a11dc0daf7641baf8411c69816566fd4c74b29c790b61185ccfdf04d7696945f"
+
+[[files]]
+name = "net3-bio.inp"
+role = "inp"
+note = "Network"
+repository = "OpenWaterAnalytics/EPANET-Matlab-Toolkit"
+path = "networks/epanet-example-networks/msx-examples/Net3-Bio/net3-bio.inp"
+url = "https://github.com/OpenWaterAnalytics/EPANET-Matlab-Toolkit/blob/d807195772188f1faf6400ad8837df77f4bb5101/networks/epanet-example-networks/msx-examples/Net3-Bio/net3-bio.inp"
+license = "EUPL-1.2"
+sha256 = "e59b2195138a4c6f8d6b62cfc58b054d2883b3b7c1dbfb8560c92bb14949a2b0"
+
+[[references]]
+text = "Zhang, W., Miller, C. T., and DiGiano, F. A. (2004). Bacterial Regrowth Model for Water Distribution Systems Incorporating Alternating Split-Operator Solution Technique. Journal of Environmental Engineering, 130(9), 932-941."
+doi = "10.1061/(ASCE)0733-9372(2004)130:9(932)"
+
+[[references]]
+text = "Shang, F., Rossman, L. A., and Uber, J. G. (2023). EPANET-MSX 2.0 User Manual, Section 5.4. EPA/600/R-22/199. U.S. Environmental Protection Agency, Cincinnati, OH."
+url = "https://cfpub.epa.gov/si/si_public_file_download.cfm?p_download_id=547058&Lab=CESER"

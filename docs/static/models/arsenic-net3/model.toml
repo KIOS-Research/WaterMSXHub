@@ -1,0 +1,30 @@
+title = "Arsenic Oxidation and Adsorption in Net3"
+summary = "The arsenic oxidation and adsorption model applied to the Net3 network."
+description = "The same reactions as the arsenic oxidation and adsorption example, applied to EPANET example network Net3. Arsenite enters from the River source, and monochloramine from both River and Lake."
+chemistry = ["Arsenic", "Chloramines"]
+network = "Net3"
+pairing = "The WNTR documentation uses this file with this network."
+
+[[files]]
+name = "Net3_arsenic.msx"
+role = "msx"
+note = "Main file"
+repository = "USEPA/WNTR"
+path = "examples/data/Net3_arsenic.msx"
+url = "https://github.com/USEPA/WNTR/blob/44ee8615989d0acde14351bb7b5a8fe8db548cea/examples/data/Net3_arsenic.msx"
+license = "BSD-3-Clause"
+sha256 = "ef7520fc06e63074f18bc01c916d2ee66f7a2cad42dad42fd9febc2737b66932"
+
+[[files]]
+name = "Net3.inp"
+role = "inp"
+note = "Network"
+repository = "USEPA/WNTR"
+path = "examples/networks/Net3.inp"
+url = "https://github.com/USEPA/WNTR/blob/44ee8615989d0acde14351bb7b5a8fe8db548cea/examples/networks/Net3.inp"
+license = "BSD-3-Clause"
+sha256 = "ea3e825c4fef0b5cba47fb06301bc85253f18b6364dc96c44d9fb492c40faa52"
+
+[[references]]
+text = "Shang, F., Rossman, L. A., and Uber, J. G. (2023). EPANET-MSX 2.0 User Manual, Sections 2.2 and 3.1. EPA/600/R-22/199. U.S. Environmental Protection Agency, Cincinnati, OH."
+url = "https://cfpub.epa.gov/si/si_public_file_download.cfm?p_download_id=547058&Lab=CESER"
