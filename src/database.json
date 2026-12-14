@@ -1,5 +1,51 @@
 {
   "resources": {
+    "opendbp": {
+      "name": "OpenDBP: Disinfection By-Products",
+      "desc": "Chlorine reacts with fast and slow organic matter and forms trihalomethanes and haloacetic acids.",
+      "year": "2024",
+      "tags": [
+        "Disinfection by-products",
+        "Chlorine",
+        "Organic carbon",
+        "CY-DBP"
+      ],
+      "species": [
+        "C_FRA",
+        "C_SRA",
+        "CL2",
+        "THMs",
+        "HAAs",
+        "WaterAge",
+        "TEMP"
+      ],
+      "doi": [
+        "10.3390/engproc2024069033"
+      ],
+      "license": [
+        "GPL-3.0"
+      ],
+      "external_url": "https://github.com/KIOS-Research/dbpRisk2/blob/87bd5b84eb2d7f41b8fcf0f82424519bf116e8c9/dbpSimulatorUI/data/reaction_models/CY_intoDBP.msx",
+      "msx_url": [
+        "https://raw.githubusercontent.com/KIOS-Research/WaterMSXHub/main/docs/static/models/opendbp/OpenDBP.msx"
+      ],
+      "inp_url": "https://raw.githubusercontent.com/KIOS-Research/WaterMSXHub/main/docs/static/models/opendbp/CY-DBP_v2.inp",
+      "permalink": "models/opendbp.html",
+      "files": [
+        {
+          "name": "OpenDBP.msx",
+          "role": "msx",
+          "sha256": "0ec4b9842705390f8eb136bc5ce1e1872e08236768c67ab7738050a102163658",
+          "url": "https://raw.githubusercontent.com/KIOS-Research/WaterMSXHub/main/docs/static/models/opendbp/OpenDBP.msx"
+        },
+        {
+          "name": "CY-DBP_v2.inp",
+          "role": "inp",
+          "sha256": "1898365e7a99c6ce3126b14891298b3692b4fdea50dde303c3d72599cef4b02a",
+          "url": "https://raw.githubusercontent.com/KIOS-Research/WaterMSXHub/main/docs/static/models/opendbp/CY-DBP_v2.inp"
+        }
+      ]
+    },
     "arsenic-adsorption": {
       "name": "Arsenic Oxidation and Adsorption",
       "desc": "Arsenite is oxidised to arsenate by monochloramine, and arsenate adsorbs to the pipe wall.",

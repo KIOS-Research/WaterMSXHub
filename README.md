@@ -1,4 +1,11 @@
 # WaterMSXHub
+[![pypi](https://img.shields.io/pypi/v/water-msx-hub.svg)](https://pypi.org/project/water-msx-hub/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+![PyPI - Python Version](https://img.shields.io/pypi/pyversions/water-msx-hub)
+[![tests](https://github.com/KIOS-Research/WaterMSXHub/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/KIOS-Research/WaterMSXHub/actions/workflows/tests.yml)
+[![Website](https://img.shields.io/website?url=https%3A%2F%2Fkios-research.github.io%2FWaterMSXHub%2F&label=docs)](https://kios-research.github.io/WaterMSXHub/)
+[![Downloads](https://img.shields.io/pepy/dt/water-msx-hub)](https://pepy.tech/project/water-msx-hub)
+[![Downloads per month](https://img.shields.io/pypi/dm/water-msx-hub)](https://pepy.tech/project/water-msx-hub)
 
 A collection of EPANET-MSX models for water quality in water distribution networks. Each model has its
 `.msx` file, the `.inp` file of its network if one is available, the source and license of every file, and the
@@ -15,7 +22,7 @@ The models are also available as the Python package *water-msx-hub*.
 
 ## Installation
 
-The package needs Python 3.11 or newer, and no other packages. It contains the model files.
+The package supports Python 3.10 - 3.15. It contains the model files and needs no other packages.
 
 ### PyPI
 
@@ -62,12 +69,17 @@ d.unload()
 
 ## How to contribute
 
-Open an issue to suggest a model or report a problem. Run the tests with `python -m unittest discover tests`.
+Open an issue to suggest a model or report a problem.
+
+A model that is not published elsewhere can be added here directly. Put its `.msx` and `.inp` files in a new folder
+`docs/static/models/<model-id>/`, with a `model.toml` like those of the other models, and open a pull request.
+
+Run the tests with `python -m unittest discover tests`.
 
 ## License
 
 MIT license, see [LICENSE](https://github.com/KIOS-Research/WaterMSXHub/blob/main/LICENSE). It covers the code and
-the website of the hub. The model files keep the licenses of their sources (MIT, BSD-3-Clause or EUPL-1.2), which
+the website of the hub. The model files keep the licenses of their sources (MIT, BSD-3-Clause, EUPL-1.2 or GPL-3.0), which
 are named in the `model.toml` of each model.
 
 The layout of the website is based on the WaterBenchmarkHub (MIT). The website also uses Bootstrap (MIT) and

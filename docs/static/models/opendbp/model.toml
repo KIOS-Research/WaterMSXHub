@@ -1,0 +1,35 @@
+title = "OpenDBP: Disinfection By-Products"
+summary = "Chlorine reacts with fast and slow organic matter and forms trihalomethanes and haloacetic acids."
+description = "Free chlorine reacts with a fast and a slow fraction of natural organic matter, at rates that depend on the water temperature, and decays at the pipe wall. The reactions form trihalomethanes (THMs) and haloacetic acids (HAAs). The model also computes water age and temperature. The file has no initial concentrations and no sources: the dbpRisk 2.0 plugin adds them from a scenario. A direct run therefore gives zero chlorine, organic matter, THMs and HAAs. Add the sources first, for example those of the scenario in the Files section."
+chemistry = ["Disinfection by-products", "Chlorine", "Organic carbon"]
+network = "CY-DBP"
+pairing = "Both files are distributed with the dbpRisk 2.0 plugin, and its scenarios for this model use nodes of this network."
+
+[[files]]
+name = "OpenDBP.msx"
+role = "msx"
+note = "Main file. Its name in dbpRisk 2.0 is CY_intoDBP.msx"
+repository = "KIOS-Research/dbpRisk2"
+path = "dbpSimulatorUI/data/reaction_models/CY_intoDBP.msx"
+url = "https://github.com/KIOS-Research/dbpRisk2/blob/87bd5b84eb2d7f41b8fcf0f82424519bf116e8c9/dbpSimulatorUI/data/reaction_models/CY_intoDBP.msx"
+license = "GPL-3.0"
+sha256 = "0ec4b9842705390f8eb136bc5ce1e1872e08236768c67ab7738050a102163658"
+
+[[files]]
+name = "CY-DBP_v2.inp"
+role = "inp"
+note = "Network"
+repository = "KIOS-Research/dbpRisk2"
+path = "dbpSimulatorUI/data/network_models/CY-DBP_v2.inp"
+url = "https://github.com/KIOS-Research/dbpRisk2/blob/87bd5b84eb2d7f41b8fcf0f82424519bf116e8c9/dbpSimulatorUI/data/network_models/CY-DBP_v2.inp"
+license = "GPL-3.0"
+sha256 = "1898365e7a99c6ce3126b14891298b3692b4fdea50dde303c3d72599cef4b02a"
+
+[[links]]
+name = "CY_DBP_scenario_tank.csv"
+note = "Scenario of dbpRisk 2.0 with sources at the tank outlet (node OutChl)"
+url = "https://github.com/KIOS-Research/dbpRisk2/blob/87bd5b84eb2d7f41b8fcf0f82424519bf116e8c9/dbpSimulatorUI/data/scenarios_data/CY_DBP_scenario_tank.csv"
+
+[[references]]
+text = "Pavlou, P., Kyriakou, M., Vrachimis, S. G., and Eliades, D. G. (2024). A Comprehensive Virtual Testbed for Modeling Disinfection Byproduct Formation in Water Distribution Networks. Engineering Proceedings, 69(1), 33."
+doi = "10.3390/engproc2024069033"
