@@ -88,6 +88,22 @@ Bootstrap Icons (MIT). All license texts are in
 
 This project is not affiliated with or endorsed by the EPA or the authors of the models.
 
+## How to cite
+
+If you use WaterMSXHub in your research, please cite it as follows:
+
+```bibtex
+@software{Kyriakou_Eliades_WaterMSXHub,
+    title = {{WaterMSXHub: A Platform for EPANET-MSX Models}},
+    author = {Kyriakou, Marios S. and Eliades, Demetrios G.},
+    year = {2026},
+    license = {MIT},
+    url = {https://github.com/KIOS-Research/WaterMSXHub}
+}
+```
+
+Please also cite the source of each model you use. The references are on the page of the model.
+
 ## References
 
 - WaterBenchmarkHub: Artelt, A., Giese, K., Vrachimis, S. G., Eliades, D. G., Polycarpou, M. M., and Hammer, B.
