@@ -1,0 +1,22 @@
+cff-version: 1.0.0
+authors:
+  - family-names: Kyriakou
+    given-names: Marios S.
+    orcid: "https://orcid.org/0000-0002-2324-8661"
+  - family-names: Eliades
+    given-names: Demetrios G.
+    orcid: "https://orcid.org/0000-0001-6184-6366"
+contact:
+  - family-names: Kyriakou
+    given-names: Marios S.
+    orcid: "https://orcid.org/0000-0002-2324-8661"
+message: "If you use this software, please cite it using these metadata."
+title: "WaterMSXHub: A Platform for EPANET-MSX Models"
+keywords:
+  - python
+  - simulation
+  - water
+  - epanet
+  - epanet-msx
+license: MIT
+repository-code: "https://github.com/KIOS-Research/WaterMSXHub"
