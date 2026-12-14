@@ -18,6 +18,7 @@ classifiers = [
 dynamic = ["version", "readme"]
 
 [project.urls]
+Homepage = "https://kios-research.github.io/WaterMSXHub/"
 Repository = "https://github.com/KIOS-Research/WaterMSXHub"
 Issues = "https://github.com/KIOS-Research/WaterMSXHub/issues"
 

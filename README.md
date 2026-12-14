@@ -9,8 +9,9 @@ WaterMSXHub follows the idea and the layout of the
 of water distribution networks. Use the WaterBenchmarkHub for networks and benchmarks, and WaterMSXHub for
 multi-species water quality models.
 
-The models are also available as the Python package *water-msx-hub*. The website is in
-[docs/](https://github.com/KIOS-Research/WaterMSXHub/tree/main/docs): open `docs/index.html` in a browser.
+The website is available at
+[https://kios-research.github.io/WaterMSXHub](https://kios-research.github.io/WaterMSXHub/), with one page per model.
+The models are also available as the Python package *water-msx-hub*.
 
 ## Installation
 
